@@ -8,6 +8,7 @@ const path = require('path')
 const config_path = path.join(__dirname, 'config.json')
 const config = JSON.parse(fs.readFileSync(config_path))
 const minify = config['pre-commit'].minify;
+const bestiaryWarnings = config['pre-commit'].bestiaryWarnings !== false;
 
 // JSON EDITING/PRETTYIFYING
 
@@ -75,10 +76,32 @@ try {
         let tilesets = JSON.parse(fs.readFileSync(`${data_directory}/Tilesets.json`))
         tilesets = tilesetFunction(tilesets)
         fs.writeFileSync(`${data_directory}/Tilesets.json`, JSON.stringify(tilesets, null, indent))
+
+        warnBestiaryErrors()
     })
 } catch (err) {
     console.error(err)
     process.exit(1)
+}
+
+function warnBestiaryErrors() {
+    if (!bestiaryWarnings) return
+    if (config.deployment.extraPath) return
+    try {
+        const { bestiaryWarnings: collectBestiaryWarnings } = require('../tools/bestiary-editor/server.js')
+        const warnings = collectBestiaryWarnings()
+        if (!warnings.length) return
+        const lines = [
+            '',
+            'WARNING: Bestiary has errors on ' + warnings.length + ' non-hidden ' + (warnings.length === 1 ? 'entry' : 'entries') + ':'
+        ]
+        warnings.forEach(entry => {
+            lines.push('  #' + entry.id + ' ' + entry.name + ': ' + entry.issues.join(', '))
+        })
+        console.log('\x1b[31m' + lines.join('\n') + '\x1b[0m')
+    } catch (err) {
+        console.log('\x1b[31mWARNING: Could not check bestiary entries: ' + err.message + '\x1b[0m')
+    }
 }
 
 // TILESETS

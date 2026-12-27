@@ -11,19 +11,21 @@ MAC_HOST=
 # 🛠️ How To Self-Compile
 Refer to the [instructions](https://github.com/the-trail-team/the-trail/blob/master/CONTRIBUTING.md#compiling-the-game) for your platform located in `CONTRIBUTING.md`.
 
-# 📜 Quest Editor
-The local quest editor needs [Node.js](https://nodejs.org/). From the repo root, run:
+# 🛠️ Editors
+Both local editors need [Node.js](https://nodejs.org/). From the repo root:
+
+Quest editor:
 
 ```
-tools\quest-editor\start.bat
-```
-
-That starts a local server and opens `http://127.0.0.1:8765`. If the editor is already running on that port, the script just opens the browser.
-
-You can also start it yourself:
-
-```
-node tools\quest-editor\server.js
+npm run quest-editor
 ```
 
 Then open `http://127.0.0.1:8765`.
+
+Bestiary editor:
+
+```
+npm run bestiary-editor
+```
+
+Then open `http://127.0.0.1:8766`.
