@@ -133,6 +133,19 @@ Bestiary.kills = function(enemyId) {
     return $gameSystem._bestiaryKills[enemyId] || 0;
 };
 
+Bestiary.defeatedCount = function() {
+    this.ensureData();
+    return this.roster().filter(function(enemy) {
+        return Bestiary.isDefeated(enemy.id);
+    }).length;
+};
+
+Bestiary.completionRate = function() {
+    var total = this.roster().length;
+    if (!total) return 0;
+    return Math.floor((this.defeatedCount() / total) * 100);
+};
+
 Bestiary.markSeen = function(enemyId) {
     if (!enemyId || !$dataEnemies[enemyId]) return;
     this.ensureData();
@@ -200,10 +213,7 @@ Bestiary.markAllDefeated = function() {
 Bestiary.updateSteam = function() {
     this.ensureData();
     if (window.OrangeGreenworks && OrangeGreenworks.setStat) {
-        var defeated = $gameSystem._bestiaryDefeated.filter(function(id) {
-            return $dataEnemies[id] && !Bestiary.isHidden($dataEnemies[id]);
-        }).length;
-        OrangeGreenworks.setStat('bestiaryDefeated', defeated);
+        OrangeGreenworks.setStat('bestiaryCompletion', this.completionRate());
     }
 };
 
@@ -699,6 +709,7 @@ DataManager.extractSaveContents = function(contents) {
     Bestiary.DataManager_extractSaveContents.call(this, contents);
     Bestiary.ensureData();
     Bestiary.seedObtainedFromParty();
+    Bestiary.updateSteam();
 };
 
 Bestiary.BattleManager_startBattle = BattleManager.startBattle;
@@ -1015,6 +1026,7 @@ Scene_Bestiary.prototype.create = function() {
     Scene_MenuBase.prototype.create.call(this);
     Bestiary.ensureData();
     Bestiary.seedObtainedFromParty();
+    Bestiary.updateSteam();
     this.createWindows();
 };
 

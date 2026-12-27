@@ -19,7 +19,10 @@ New bosses, the bestiary, psychoactive compounds, balance changes, progression i
 - Implemented a bestiary.
 - Added a new Matt cutscene in Telluria Castle Town.
 - Dalia can now serve you food.
-- Added 4 new achievements:
+- Added 7 new achievements:
+  - Monster Hunter
+  - Apex Predator
+  - Slayer of Worlds
   - Full Potential
   - On My Own Terms
   - Firing Squad
