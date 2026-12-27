@@ -190139,7 +190139,7 @@
     ],
     "mode": 1,
     "name": "DTR: Inside A",
-    "note": "",
+    "note": "<Inside>",
     "tilesetNames": [
       "fsm_D_Inside01_A1",
       "fsm_D_Inside01_A2",
@@ -198350,7 +198350,7 @@
     ],
     "mode": 1,
     "name": "DTR: Inside A'",
-    "note": "",
+    "note": "<Inside>",
     "tilesetNames": [
       "fsm_D_Inside01_A1",
       "fsm_D_Inside01_A2",
@@ -206561,7 +206561,7 @@
     ],
     "mode": 1,
     "name": "DTR: Inside B",
-    "note": "",
+    "note": "<Inside>",
     "tilesetNames": [
       "fsm_D_Inside01_A1",
       "fsm_D_Inside01_A2",
