@@ -20844,7 +20844,7 @@
         "indent": 0,
         "parameters": [
           31,
-          "map_telluria",
+          "terrys_plans",
           1,
           0,
           640,
@@ -20885,7 +20885,7 @@
         "indent": 0,
         "parameters": [
           [
-            "Close map"
+            "Put away"
           ],
           0,
           0,
@@ -20898,7 +20898,7 @@
         "indent": 0,
         "parameters": [
           0,
-          "Close map"
+          "Put away"
         ]
       },
       {

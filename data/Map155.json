@@ -12385,6 +12385,27 @@
               ]
             },
             {
+              "code": 203,
+              "indent": 0,
+              "parameters": [
+                7,
+                0,
+                25,
+                29,
+                4
+              ]
+            },
+            {
+              "code": 126,
+              "indent": 0,
+              "parameters": [
+                341,
+                0,
+                0,
+                1
+              ]
+            },
+            {
               "code": 250,
               "indent": 0,
               "parameters": [
@@ -12400,7 +12421,14 @@
               "code": 230,
               "indent": 0,
               "parameters": [
-                120
+                60
+              ]
+            },
+            {
+              "code": 117,
+              "indent": 0,
+              "parameters": [
+                91
               ]
             },
             {
@@ -12964,9 +12992,9 @@
           },
           "moveSpeed": 3,
           "moveType": 0,
-          "priorityType": 0,
+          "priorityType": 1,
           "stepAnime": false,
-          "through": false,
+          "through": true,
           "trigger": 0,
           "walkAnime": true
         }
