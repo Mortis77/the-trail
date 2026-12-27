@@ -11667,6 +11667,13 @@
               "parameters": []
             },
             {
+              "code": 356,
+              "indent": 0,
+              "parameters": [
+                "HideActiveQuestWindow"
+              ]
+            },
+            {
               "code": 250,
               "indent": 0,
               "parameters": [
@@ -12316,6 +12323,13 @@
               ]
             },
             {
+              "code": 356,
+              "indent": 1,
+              "parameters": [
+                "ShowActiveQuestWindow"
+              ]
+            },
+            {
               "code": 115,
               "indent": 1,
               "parameters": []
@@ -12364,6 +12378,13 @@
               ]
             },
             {
+              "code": 356,
+              "indent": 3,
+              "parameters": [
+                "ShowActiveQuestWindow"
+              ]
+            },
+            {
               "code": 115,
               "indent": 3,
               "parameters": []
@@ -12410,6 +12431,13 @@
                 ],
                 120,
                 true
+              ]
+            },
+            {
+              "code": 356,
+              "indent": 0,
+              "parameters": [
+                "ShowActiveQuestWindow"
               ]
             },
             {
