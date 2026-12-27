@@ -1268,7 +1268,7 @@
       "From": "General",
       "Location": "Telluria Castle",
       "Description": [
-        "DEBRIEFED BY GENERAL",
+        "\\c[4]Bladesville's Town Master\\c[0] and the \\c[4]general of Telluria's army\\c[0] debriefed us on the state of affairs regarding \\c[4]Terry\\c[0] and the \\c[4]Dandy Toads\\c[0]. I can't believe how far this situation has escalated...<br><br>The \\c[4]Dandy Toads\\c[0]... \\c[4]Big Mouth\\c[0] and \\c[4]Smart Mouth\\c[0] in particular. To think we met them all the back in \\c[4]Adon\\c[0]! I didn't expect them to cross to \\c[4]Telluria\\c[0] and become the leaders of a crime group.<br><br>And \\c[4]Terry\\c[0]... \\N[4] knows way more about him than me, but after what happened last time in the \\c[4]Haven Harbor Underground\\c[0], I bet he has it out for us.<br><br>Let's watch our backs as we investigate leads at the \\c[4]oasis\\c[0] and the \\c[4]Haven Harbor Underground\\c[0].",
         "HEADING TO POISON SWAMP",
         "INVESTIGATING RUINED CITADEL",
         "REACH THE TOP OF THE CITADEL",
@@ -1276,7 +1276,7 @@
       ],
       "Objectives List": [
         "Investigate the \\c[4]Dandy Toads\\c[0] at the \\c[4]Oasis\\c[0]",
-        "Investigate \\ii[341] in \\c[4]Haven Harbor\\c[0]",
+        "Investigate \\ii[341] in the \\c[4]Haven Harbor Underground\\c[0]",
         "Investigate the \\c[4]Poison Swamp\\c[0] in \\c[4]Southern Telluria\\c[0]",
         "Investigate the \\c[4]Ruined Citadel\\c[0]",
         "Reach the top of \\c[4]The Inventor's Citadel\\c[0]"
