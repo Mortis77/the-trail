@@ -2127,7 +2127,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "The door is locked."
+                "It's locked."
               ]
             },
             {
@@ -2419,7 +2419,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "The door is locked."
+                "It's locked."
               ]
             },
             {
@@ -2719,7 +2719,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "The door is locked."
+                "It's locked."
               ]
             },
             {
@@ -2997,7 +2997,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "The door is locked."
+                "It's locked."
               ]
             },
             {
@@ -3076,49 +3076,6 @@
               "parameters": [
                 "<Icon on Event: 284>"
               ]
-            },
-            {
-              "code": 111,
-              "indent": 0,
-              "parameters": [
-                1,
-                42,
-                0,
-                3,
-                4
-              ]
-            },
-            {
-              "code": 101,
-              "indent": 1,
-              "parameters": [
-                "",
-                0,
-                0,
-                2
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 1,
-              "parameters": [
-                "A strong gust of sand slams the door shut."
-              ]
-            },
-            {
-              "code": 115,
-              "indent": 1,
-              "parameters": []
-            },
-            {
-              "code": 0,
-              "indent": 1,
-              "parameters": []
-            },
-            {
-              "code": 412,
-              "indent": 0,
-              "parameters": []
             },
             {
               "code": 111,
@@ -3394,7 +3351,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "The door is locked."
+                "It's locked."
               ]
             },
             {
@@ -3496,7 +3453,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "The door is locked."
+                "It's locked?"
               ]
             },
             {
@@ -3726,7 +3683,7 @@
               "code": 401,
               "indent": 1,
               "parameters": [
-                "The door is locked."
+                "It's locked."
               ]
             },
             {
