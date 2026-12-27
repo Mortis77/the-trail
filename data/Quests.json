@@ -1320,13 +1320,14 @@
       "From": "Sam Payne",
       "Location": "Haven Harbor",
       "Description": [
-        "TALK TO SAM PAYNE AND HENRY",
-        "TALK TO SHADE",
+        "FIND OUT MORE",
         "INFILTRATE AND DESTROY THE FACTORY",
         "QUEST COMPLETE"
       ],
       "Objectives List": [
-        "Speak to \\c[4]Shade\\c[0] in the \\c[4]Haven Harbor Underground\\c[0]",
+        "Learn more about \\ii[341] from \\c[4]Sam Payne\\c[0]",
+        "Learn more about \\ii[341] from \\c[4]Henry\\c[0]",
+        "Learn more about \\ii[341] from \\c[4]Shade\\c[0] in the \\c[4]Haven Harbor Underground\\c[0]",
         "Infiltrate and destroy \\c[4]Terry's Factory\\c[0] with \\c[4]Shade\\c[0]"
       ],
       "Visible Objectives": [

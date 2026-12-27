@@ -12653,7 +12653,7 @@
     {
       "id": 49,
       "name": "slowtrash-template",
-      "note": "<Follower Trigger>",
+      "note": "<Follower Trigger> <Always Update Movement>",
       "pages": [
         {
           "conditions": {
@@ -12780,41 +12780,6 @@
                   ],
                   "indent": null
                 }
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                78,
-                78,
-                0,
-                3,
-                7,
-                0,
-                0
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                79,
-                79,
-                0,
-                0,
-                2
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                80,
-                80,
-                0,
-                0,
-                11
               ]
             },
             {
@@ -12932,7 +12897,7 @@
     {
       "id": 51,
       "name": "medtrash-template",
-      "note": "<Follower Trigger>",
+      "note": "<Follower Trigger> <Always Update Movement>",
       "pages": [
         {
           "conditions": {
@@ -13062,41 +13027,6 @@
               ]
             },
             {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                78,
-                78,
-                0,
-                3,
-                7,
-                0,
-                0
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                79,
-                79,
-                0,
-                0,
-                2
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                80,
-                80,
-                0,
-                0,
-                11
-              ]
-            },
-            {
               "code": 117,
               "indent": 0,
               "parameters": [
@@ -13211,7 +13141,7 @@
     {
       "id": 53,
       "name": "fasttrash-template",
-      "note": "<Follower Trigger>",
+      "note": "<Follower Trigger> <Always Update Movement>",
       "pages": [
         {
           "conditions": {
@@ -13338,41 +13268,6 @@
                   ],
                   "indent": null
                 }
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                78,
-                78,
-                0,
-                3,
-                7,
-                0,
-                0
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                79,
-                79,
-                0,
-                0,
-                2
-              ]
-            },
-            {
-              "code": 122,
-              "indent": 0,
-              "parameters": [
-                80,
-                80,
-                0,
-                0,
-                11
               ]
             },
             {

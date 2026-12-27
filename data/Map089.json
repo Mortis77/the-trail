@@ -18344,7 +18344,7 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "drill, and what seems to be a mechanical weapon."
+                "drill, and what seems to be an advanced firearm."
               ]
             },
             {
@@ -18361,21 +18361,28 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "\\mastBut not just any mechanical weapon... this is"
+                "\\mastBut not just any firearm... this is unlike"
               ]
             },
             {
               "code": 401,
               "indent": 0,
               "parameters": [
-                "unlike any crossbow or compound bow I have ever"
+                "anything I've ever seen before! Extremely"
               ]
             },
             {
               "code": 401,
               "indent": 0,
               "parameters": [
-                "laid my eyes on! And the wounds..."
+                "compact, and likely capable of things our"
+              ]
+            },
+            {
+              "code": 401,
+              "indent": 0,
+              "parameters": [
+                "blunderbusses can't compete with."
               ]
             },
             {
@@ -18596,58 +18603,6 @@
               ]
             },
             {
-              "code": 242,
-              "indent": 0,
-              "parameters": [
-                2
-              ]
-            },
-            {
-              "code": 230,
-              "indent": 0,
-              "parameters": [
-                120
-              ]
-            },
-            {
-              "code": 101,
-              "indent": 0,
-              "parameters": [
-                "Telluria1",
-                3,
-                0,
-                2
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 0,
-              "parameters": [
-                "\\gnrIt makes perfect sense, too... Terry's plan was to drain"
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 0,
-              "parameters": [
-                "and excavate the oasis to extract a valuable mineral from"
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 0,
-              "parameters": [
-                "underneath, then use it to manufacture a powerful weapon."
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 0,
-              "parameters": [
-                "But it looks like the Dandy Toads will get there first!"
-              ]
-            },
-            {
               "code": 356,
               "indent": 0,
               "parameters": [
@@ -18683,6 +18638,13 @@
               "indent": 0,
               "parameters": [
                 "New Quest!"
+              ]
+            },
+            {
+              "code": 242,
+              "indent": 0,
+              "parameters": [
+                2
               ]
             },
             {

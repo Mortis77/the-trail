@@ -20538,14 +20538,14 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "Though the projectile that crossbow shot"
+                "Though the projectile that firearm"
               ]
             },
             {
               "code": 401,
               "indent": 0,
               "parameters": [
-                "looks so odd..."
+                "shot looks so odd..."
               ]
             },
             {
@@ -20562,21 +20562,14 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "\\p3I've never seen something like this. How"
+                "\\p3I've never seen something like this."
               ]
             },
             {
               "code": 401,
               "indent": 0,
               "parameters": [
-                "would you even load it? The crossbow the"
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 0,
-              "parameters": [
-                "attacker used must be highly modified."
+                "How would you even load it?"
               ]
             },
             {

@@ -12085,7 +12085,7 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "someone. Must be some kind of new weapon that"
+                "someone. Must be some kind of new firearm that"
               ]
             },
             {
@@ -12452,21 +12452,7 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "so small shoot such powerful ammo? And that"
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 0,
-              "parameters": [
-                "bolt... it's so small and thick. I've never"
-              ]
-            },
-            {
-              "code": 401,
-              "indent": 0,
-              "parameters": [
-                "seen anything like this before."
+                "so small shoot such powerful ammo?"
               ]
             },
             {
@@ -12483,7 +12469,7 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "\\p4The ammo... that's the same thing they"
+                "\\p4That ammo... that's the same thing they"
               ]
             },
             {
