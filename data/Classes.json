@@ -3254,6 +3254,11 @@
         "level": 35,
         "note": "",
         "skillId": 156
+      },
+      {
+        "level": 50,
+        "note": "",
+        "skillId": 107
       }
     ],
     "name": "Rogue",
